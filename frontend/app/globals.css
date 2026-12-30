@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #172623;
+  --color-moss: #235c4e;
+  --color-paper: #f5f6f1;
+  --color-line: #dce3dc;
+  --color-muted: #586a64;
+}
+:root { background: #f5f6f1; color: #172623; }
+body { font-family: Arial, Helvetica, sans-serif; }
+a, button { -webkit-tap-highlight-color: transparent; }
+a:focus-visible, button:focus-visible { outline: 3px solid #50816f; outline-offset: 4px; }
