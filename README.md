@@ -30,13 +30,27 @@ External emails, payment execution and autonomous actions are outside the MVP sc
 
 ```text
 operon/
-├── frontend/    # Planned Next.js application
+├── frontend/    # Next.js App Router frontend
 ├── backend/     # Planned FastAPI service
 ├── .gitignore
 └── README.md
 ```
 
-## Setup — coming soon
+## Week 2 frontend skeleton
 
-This repository contains the initial project structure only. Development and setup instructions will follow as the application is built. No credentials, real customer data or working deployments are included.
+Run locally:
+
+```bash
+cd frontend
+npm ci
+npm run dev
+```
+
+Visit http://localhost:3000. Routes: `/`, `/dashboard`, `/analyst`, `/login`. Four reusable components are in `frontend/components/`. The app uses illustrative data only; authentication, back end and AI integration are planned for later weeks.
+
+Run `npm run lint` and `npm run build` to validate the frontend.
+
+[Week 2 Figma wireframes](https://www.figma.com/design/983375Iv2exG7MxykESFzm).
+
+No credentials or real customer data are included.
 
